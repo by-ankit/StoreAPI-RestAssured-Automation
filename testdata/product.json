@@ -1,0 +1,37 @@
+[
+  {
+    "title":"Portable speaker",
+    "price": "12",
+    "description": "waterproof",
+    "image": "https://i.pravatar.cc/101",
+    "category": "audio"
+  },
+  {
+    "title":"Smart Watch",
+    "price": "12",
+    "description": "waterproof",
+    "image": "https://i.pravatar.cc/101",
+    "category": "wearables"
+  },
+  {
+    "title":"Bluetooth speaker",
+    "price": "12",
+    "description": "waterproof",
+    "image": "https://i.pravatar.cc/101",
+    "category": "audio"
+  },
+  {
+    "title":"Phone",
+    "price": "12",
+    "description": "waterproof",
+    "image": "https://i.pravatar.cc/101",
+    "category": "audio"
+  },
+  {
+    "title":"Earbuds",
+    "price": "12",
+    "description": "waterproof",
+    "image": "https://i.pravatar.cc/101",
+    "category": "audio"
+  }
+]
